@@ -1,0 +1,41 @@
+## Ella Johnson: Luzes de Paris
+
+Você olha para o seu pequeno apartamento no subúrbio. O aluguel de €600 já foi pago, mas agora restam apenas **€600** na sua carteira para o mês inteiro. 
+
+Seu turno na cafeteria começa em breve. O que você decide fazer?
+
+(set: $dinheiro to 600)
+(set: $energia to 100)
+(set: $felicidade to 70)
+
+[[Ir direto para o trabalho (Gasta €2.50 de metrô)->Trabalho]]
+[[Ir ao mercado antes (Gasta €30)->Mercado]]
+[[Ir a pé para economizar (Leva muito tempo)->Caminhada]]
+Você chega cedo na cafeteria. Madame Sophie, a dona, percebe sua pontualidade e acena com a cabeça.
+
+"Bem-vinda, Ella. Não se atrase, Paris não espera por ninguém", diz ela secamente.
+
+O dia é cansativo. Você serve dezenas de espressos e limpa mesas. 
+Ao final do dia, você recebeu seu primeiro pagamento proporcional e algumas gorjetas.
+
+(set: $dinheiro to $dinheiro - 2.50 + 45)
+(set: $energia to $energia - 20)
+(set: $felicidade to $felicidade + 5)
+
+**Status Atual:**
+Dinheiro: €$dinheiro
+Energia: $energia%
+
+[[Voltar para casa descansar->Apartamento]]
+Você gasta €30 em pão, queijo, ovos e café. Pelo menos você não passará fome nos próximos dias. 
+Porém, você chega em cima da hora no trabalho e Madame Sophie te olha feio.
+
+(set: $dinheiro to $dinheiro - 32.50 + 40)
+(set: $energia to $energia - 10)
+(set: $felicidade to $felicidade + 10)
+
+**Status Atual:**
+Dinheiro: €$dinheiro
+Energia: $energia%
+
+[[Ir para o turno de trabalho->Trabalho]]
